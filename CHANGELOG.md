@@ -1,3 +1,22 @@
+## [2.0.0](https://github.com/wmfs/asl-choice-processor/compare/v1.26.0...v2.0.0) (2026-11-30)
+
+### ⚠ BREAKING CHANGES
+
+* Choice definitions are now validated when the processor is
+created and invalid ones throw ChoiceDefinitionError (unknown or multiple
+operators, wrong comparison value types such as StringEquals: null or
+NumericEquals: "5", non-boolean Is* values, missing Next). Comparisons no
+longer coerce types, so values of the wrong type fall through to Default.
+
+### New Feature(s) :rocket:
+
+* [sc-34536] asl-choice-processor: fill States Language Choice rule gaps and fix comparison bugs ([#396](https://github.com/wmfs/asl-choice-processor/issues/396)) ([5153a70](https://github.com/wmfs/asl-choice-processor/commit/5153a7056ce5478e75e6acd251bd8329e76a0495))
+
+### CICD Configuration Changes :construction_worker:
+
+* add tymly-ci commit check [sc-34622] ([1ca2047](https://github.com/wmfs/asl-choice-processor/commit/1ca2047507509c5316796247f94b2b1b6cbd743f))
+* use wmfs/tymly-ci@1 [sc-34622] ([#398](https://github.com/wmfs/asl-choice-processor/issues/398)) ([de8df00](https://github.com/wmfs/asl-choice-processor/commit/de8df0052271f48ba2c054d13650f78096bdff07))
+
 ## [1.26.0](https://github.com/wmfs/asl-choice-processor/compare/v1.25.1...v1.26.0) (2026-10-30)
 
 ### Build system dependencies :hammer:
